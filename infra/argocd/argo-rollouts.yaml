@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://argoproj.github.io/argo-helm
     chart: argo-rollouts
-    targetRevision: 3.5.2
+    targetRevision: 2.43.12
   destination:
     server: https://kubernetes.default.svc
     namespace: argo-rollouts

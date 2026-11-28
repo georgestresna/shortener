@@ -9,6 +9,7 @@ spec:
     repoURL: https://github.com/georgestresna/shortener.git
     targetRevision: main
     path: infra/argocd
+  destination:
     server: https://kubernetes.default.svc
     namespace: argocd
   syncPolicy:
