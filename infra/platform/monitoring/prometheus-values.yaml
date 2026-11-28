@@ -10,5 +10,6 @@ server:
   global:
     scrape_interval: 15s
   retention: 7d
+  retentionSize: 1GB
   persistentVolume:
     size: 2Gi

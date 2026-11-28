@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - "app/**"
-      - ".github/workflows/release.yml"
+      - ".github/workflows/release.yaml"
 
 permissions:
   contents: write        # commit-ul cu tag-ul nou în infra/

@@ -15,3 +15,5 @@ datasources:
         type: prometheus
         url: http://prometheus-server.monitoring.svc
         isDefault: true
+admin:
+  existingSecret: grafana-admin
